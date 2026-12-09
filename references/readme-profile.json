@@ -1,0 +1,119 @@
+{
+  "skill_description": "XXD Panel 368｜Text Light Cone: keeps the photo and turns its subject and brightest light into a duotone minimalist film poster on a warm near-black field — one cone of airbrushed, mist-soft light in a single saturated low-key colour from the photo's warmest glow, widening rows of light-coloured body copy building the cone, and the subject pressed into a tiny base silhouette under bare dark headroom. Symmetrical and low-weighted, it sets a two-line title naming a concrete object, action or place from the photo, an unmoralising inner monologue, and bracketed navigation readouts at the corners and top and bottom midpoints; Chinese uses simplified characters. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-368 or asks for a text-built light cone, a night-drive film poster or a dark duotone silhouette from a photo.",
+  "short_description": "文字光锥：把照片主体压成暗场底部的缩微剪影，用逐行加宽的同色文字排成一束锥形微光",
+  "zh-CN": {
+    "name": "文字光锥",
+    "tagline": "把照片主体压成暗场底部的缩微剪影，用逐行加宽的同色文字排成一束锥形微光。",
+    "look": "画面像一张孤独温柔的极简夜行电影海报，从原照片里只提炼出主体、最亮处和最暖的那一缕光色，铺在暖调近黑的双色调暗场里。一束锥形光用单色专色与喷枪点染的散射光从暗处渗出，边缘呈雾化柔边，主体被压成光锥底部一小点缩微剪影；色相随照片最暖的光色而变，保持低调明度、高纯度单色与强明暗对比，传达孤寂、静谧而微温的感受。构图沿中轴对称，重心沉在画面下方，上方留出大片干净的暗场空白，空白处不添任何装饰。中上部有两行取自照片具体物件、动作或地点的标题，正文与光同色、沿光锥轮廓排成逐行加宽的三角字阵，以文字造光，写一段不写感悟的心声独白，四角与上下边中点各放一枚像导航仪读数一样的方括号微字；使用中文时一律用简体。",
+    "traits": [
+      "暖调近黑暗场",
+      "喷枪雾化锥形光",
+      "逐行加宽三角字阵",
+      "底部缩微剪影",
+      "高纯度低明单色",
+      "方括号导航微字"
+    ],
+    "good": [
+      "夜里或暗处带明显暖光源的画面：路灯下撑伞的人、提着油灯的背影、烛光里的侧脸、落在床上的窗光",
+      "轮廓清楚的安静单体：蜷着打盹的小狗、窗边的陶罐花枝、暗巷里停着的一辆自行车、山坡上的亮灯小屋",
+      "带有一抹鲜明暖色的静物或弱光照片：暗底上的石榴与苹果、热茶与陶杯、深色木桌上的柑橘，亮处会定下整束光的颜色"
+    ],
+    "poor": [
+      "需要看清五官表情、衣物细节或完整环境的照片，主体在这里会缩成底部一小点剪影",
+      "热闹人群、明快合影或信息繁杂的全景街拍，画面偏向孤寂安静的单点留白",
+      "想要多彩配色、明亮白底、硬边舞台聚光灯、空白处加装饰图案，或完全不要文字的需求"
+    ]
+  },
+  "en": {
+    "name": "Text Light Cone",
+    "tagline": "Presses your photo's subject into a tiny silhouette beneath a dark-field cone of light built from words.",
+    "look": "The design reads like a quiet, lonely minimalist film poster for a late-night drive, distilling only the photo's subject, brightest area and warmest light onto a warm near-black duotone field. One cone of airbrushed, stippled scattered light with mist-soft edges seeps out of the darkness in a single spot colour, while the subject is pressed into a tiny silhouette resting as a small dot at the cone's base; the hue shifts with the warmest light in each photo, held to a low-key value, high monochrome saturation and strong light-dark contrast for a solitary, faintly warm mood. Everything balances along the central axis with the weight sunk low and a wide stretch of empty dark headroom above, with no decorative marks added to the blank space. In the upper middle sits a two-line title drawn from a concrete object, action or place in the photo, beneath it an unmoralising inner monologue in the light's own colour widening row by row along the cone's outline so the words themselves build the light, and at each corner and the top and bottom midpoints sit tiny bracketed labels like navigation-display readouts; whenever Chinese is used, it stays in simplified characters.",
+    "traits": [
+      "Warm near-black field",
+      "Airbrushed mist-soft light cone",
+      "Widening triangular text cone",
+      "Tiny base silhouette",
+      "Low-key saturated monochrome",
+      "Bracketed navigation readouts"
+    ],
+    "good": [
+      "Night or dim-light scenes with a clear warm light source: a person with an umbrella under a streetlamp, someone holding a lantern, a candlelit face, a shaft of light across a bed",
+      "Quiet single subjects with a clean silhouette: a dozing dog, a ceramic vase by a window, a bicycle parked in a dark lane, a lit cabin on a dark hill",
+      "Low-light still lifes or photos with one vivid warm colour: pomegranates on a dark cloth, a cup of warm tea, citrus on dark wood, where the warmest glow sets the hue of the whole cone"
+    ],
+    "poor": [
+      "Photos where facial features, fine detail or the full surroundings must stay readable, since the subject shrinks into a tiny silhouette at the base",
+      "Crowded scenes, cheerful group shots or busy wide street views, since the mood is solitary and centred on one tiny anchor",
+      "Requests for multi-colour palettes, bright white grounds, hard-edged spotlights, decorative ornaments in the empty space, or a completely text-free poster"
+    ]
+  },
+  "ja": {
+    "name": "文字の光錐",
+    "tagline": "写真の主体を暗い地の底に小さなシルエットとして沈め、行ごとに広がる同色の文字で一筋の光の円錐を組みます。",
+    "look": "夜のドライブ映画を思わせる、孤独で穏やかなミニマル調の二色ポスターのように仕上がり、元の写真からは主体と最も明るい箇所、そして一番あたたかい光の色だけを抜き出して、ほのかに暖みを帯びた黒に近い暗い地に沈めます。単色の特色とエアブラシの細かな点描による散乱光が霧のように柔らかな輪郭で暗闇からにじみ出して一筋の光の円錐をつくり、主体はその底に置かれたごく小さなシルエットに収まりますが、色相は写真で一番あたたかい光に合わせて変わりつつ、低い明度と高い彩度の単色、強い明暗対比で静かな微温を保ちます。構図は中心軸で左右対称に整え、重心を下寄りに沈めて上部には広い暗闇の余白を保ち、空き地には装飾を一切足しません。中上部に写真の中の具体的な物や動き、場所から取った二行の題を置き、本文は光と同じ色で円錐の輪郭に沿って行ごとに広がる三角の字組みにして文字で光を形づくり、感想を語らない心の独白を綴り、四隅と上下辺の中央にはナビの表示のような角括弧付きの極小ラベルを添えます（中国語を使う場合は簡体字のみ）。",
+    "traits": [
+      "暖みのある近黒の地",
+      "霧状にじみの光の円錐",
+      "行ごとに広がる三角字組み",
+      "底に沈む小さなシルエット",
+      "低明度高彩度の単色",
+      "角括弧のナビ風極小表示"
+    ],
+    "good": [
+      "夜や暗がりに明確な暖色の光源がある写真：街灯の下で傘を差す人、ランタンを持つ後ろ姿、ろうそくに照らされた横顔、ベッドに差し込む光",
+      "輪郭のはっきりした静かな単体：丸まって眠る犬、窓辺の陶器の壺と枝葉、暗い路地に停めた自転車、闇に灯る小さな小屋",
+      "鮮やかな暖色を含む静物や暗めの写真：暗い布の上のざくろ、湯気の立つお茶、暗い木卓の柑橘（最もあたたかい光が円錐全体の色を決めます）"
+    ],
+    "poor": [
+      "表情や細部、背景全体をはっきり見せたい写真（主体は底の小さなシルエットに縮みます）",
+      "にぎやかな群衆、明るい集合写真、情報量の多い街並みの全景（孤独で静かな一点構成になります）",
+      "多色使い、明るい白地、輪郭の硬いスポットライト、余白への装飾、あるいは文字を一切入れない仕上がりを求める場合"
+    ]
+  },
+  "ko": {
+    "name": "글자 빛원뿔",
+    "tagline": "사진 속 주체를 어두운 바탕 아래의 작은 실루엣으로 누르고, 줄마다 넓어지는 같은 색 글자로 빛의 원뿔을 세웁니다.",
+    "look": "밤길 영화 포스터처럼 고독하고 잔잔한 두 색 미니멀 화면으로 바뀌며, 원래 사진에서는 주체와 가장 밝은 곳, 그리고 가장 따뜻한 빛의 색만 추려 온기가 감도는 검정에 가까운 어두운 바탕에 담습니다. 단색 별색과 에어브러시 점묘 산란광, 안개처럼 부드러운 가장자리로 어둠 속에서 원뿔 모양의 빛줄기가 배어 나오고, 주체는 그 빛바닥에 점처럼 작게 눌린 실루엣으로 놓이며, 색상은 사진 속 가장 따뜻한 빛에 따라 달라지되 낮은 명도와 높은 채도의 단색, 강한 명암 대비를 유지해 고요하고 미지근한 온기를 전합니다. 구도는 중심축을 따라 좌우 대칭을 이루고 무게중심을 아래쪽에 가라앉히며, 위쪽에는 넓은 어두운 여백을 비워 두고 빈 공간에는 어떤 장식도 더하지 않습니다. 중상단에는 사진 속 구체적인 사물이나 동작, 장소에서 따온 두 줄 제목을 두고, 본문은 빛과 같은 색으로 원뿔 윤곽을 따라 줄마다 넓어지는 삼각 글자 배열을 이루어 글자로 빛을 만들며 감상이나 교훈이 없는 속마음 독백을 적고, 네 모서리와 위아래 변 가운데에는 내비게이션 수치 같은 대괄호 작은 표기를 넣으며 중국어를 쓸 때는 간체자만 사용합니다.",
+    "traits": [
+      "온기 있는 근흑 바탕",
+      "안개처럼 번지는 원뿔 빛",
+      "줄마다 넓어지는 삼각 글자 배열",
+      "바닥의 작은 실루엣",
+      "저명도 고채도 단색",
+      "대괄호 내비게이션 소표기"
+    ],
+    "good": [
+      "밤이나 어두운 곳에 따뜻한 광원이 분명한 사진: 가로등 아래 우산을 쓴 사람, 등불을 든 뒷모습, 촛불 앞의 얼굴, 침대 위로 스며든 한 줄기 빛",
+      "윤곽이 뚜렷한 고요한 단일 대상: 웅크려 조는 강아지, 창가의 도자기 화병과 나뭇가지, 어두운 골목의 자전거, 밤언덕에 불 켜진 작은 집",
+      "선명한 난색이 담긴 정물이나 저조도 사진: 어두운 천 위의 석류와 사과, 따뜻한 찻잔, 짙은 나무 탁자의 감귤(가장 따뜻한 빛이 원뿔 전체 색을 정합니다)"
+    ],
+    "poor": [
+      "표정이나 세밀한 질감, 주변 배경 전체가 잘 보여야 하는 사진(주체가 바닥의 아주 작은 실루엣으로 줄어듭니다)",
+      "북적이는 군중, 밝은 단체 사진, 요소가 많은 번화가 전경(고독하고 고요한 단일 구도에 맞습니다)",
+      "여러 색을 쓰거나 밝은 흰 바탕, 경계가 딱딱한 무대 스포트라이트, 여백의 장식, 또는 글자가 전혀 없는 화면을 원하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "مخروط الكلمات المضيء",
+    "tagline": "يضغط عنصر صورتك إلى ظلّ دقيق أسفل أرضية داكنة، ويبني فوقه مخروط ضوء دافئاً من سطور تتّسع صفّاً بعد صف.",
+    "look": "تبدو اللوحة كملصق فيلم ليليّ هادئ ومقتصد بلونين، إذ لا تستخلص من الصورة الأصلية سوى العنصر الرئيسي وأشدّ موضع إضاءة فيها وأدفأ لون ضوئي لتضعه على أرضية دافئة تقارب السواد. ينساب من العتمة مخروط ضوء واحد بلون خاصّ مفرد عبر رشّ ناعم منقّط وحواف ضبابية رقيقة، فيما يُضغط العنصر إلى ظلّ دقيق كالنقطة عند قاعدة المخروط؛ وتتبدّل درجة اللون وفق أدفأ ضوء في كل صورة مع الحفاظ على سطوع منخفض وتشبع لوني عالٍ وتباين حاد بين النور والظلمة ينقل إحساساً بالعزلة والسكينة والدفء الخفيف. يتّزن التكوين بتماثل حول المحور الأوسط مع ثقل هابط إلى الأسفل وفراغ علويّ داكن فسيح لا تُضاف إليه أي زخارف. وفي أعلى الوسط يظهر عنوان من سطرين مأخوذ من شيء ملموس أو حركة أو مكان في الصورة، وتحته نصّ بلون الضوء نفسه تتّسع سطوره صفّاً بعد صفّ على هيئة مثلّث يشكّل الضوء بالكلمات ويحمل مناجاة داخلية بلا مواعظ، بينما تجلس في الزوايا الأربع ومنتصفي الحافتين العليا والسفلى قراءات دقيقة بين قوسين معقوفين تشبه شاشة ملاحة، وتُكتب الصينية عند استخدامها بالحروف المبسّطة فقط.",
+    "traits": [
+      "أرضية دافئة تقارب السواد",
+      "مخروط ضوء ضبابي بالرشّ",
+      "نصّ مثلّثيّ يبني الضوء",
+      "ظلّ دقيق عند القاعدة",
+      "لون أحاديّ داكن عالي التشبع",
+      "قراءات ملاحة بين قوسين معقوفين"
+    ],
+    "good": [
+      "لقطات ليلية أو خافتة فيها مصدر ضوء دافئ واضح: شخص بمظلة تحت مصباح شارع، حامل مصباح زيتي، وجه على ضوء شمعة، خيط ضوء على سرير",
+      "عناصر مفردة هادئة ذات محيط واضح: كلب غافٍ، مزهرية خزفية بجانب نافذة، دراجة في زقاق معتم، كوخ مضاء على تل ليلي",
+      "طبيعة صامتة أو صور خافتة تحمل لوناً دافئاً صريحاً: رمان على قماش داكن، كوب شاي دافئ، حمضيات على خشب قاتم، إذ يحدّد أدفأ توهّج لون المخروط كله"
+    ],
+    "poor": [
+      "الصور التي يجب أن تبقى فيها ملامح الوجه أو التفاصيل الدقيقة أو المحيط الكامل واضحة، لأن العنصر ينكمش إلى ظلّ دقيق في الأسفل",
+      "مشاهد الحشود والصور الجماعية المبهجة أو لقطات الشوارع المزدحمة، إذ يقوم المزاج على العزلة ومركز وحيد صغير",
+      "طلب ألوان متعددة أو خلفية بيضاء ساطعة أو بقعة ضوء حادة الحواف أو زخارف في الفراغ أو تصميم خالٍ تماماً من النص"
+    ]
+  }
+}
