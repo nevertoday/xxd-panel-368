@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 368｜Text Light Cone: keeps the photo and turns its subject and brightest light into a duotone minimalist film poster on a warm near-black field — one cone of airbrushed, mist-soft light in a single saturated low-key colour from the photo's warmest glow, widening rows of light-coloured body copy building the cone, and the subject pressed into a tiny base silhouette under bare dark headroom. Symmetrical and low-weighted, it sets a two-line title naming a concrete object, action or place from the photo, an unmoralising inner monologue, and bracketed navigation readouts at the corners and top and bottom midpoints; Chinese uses simplified characters. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-368 or asks for a text-built light cone, a night-drive film poster or a dark duotone silhouette from a photo.",
-  "short_description": "文字光锥：把照片主体压成暗场底部的缩微剪影，用逐行加宽的同色文字排成一束锥形微光",
+  "short_description": "黑底三角光·喷枪点染·影院灯箱：把照片主体压成暗场底部的缩微剪影，用逐行加宽的同色文字排成一束锥形微光",
   "zh-CN": {
-    "name": "文字光锥",
+    "name": "黑底三角光·喷枪点染·影院灯箱",
+    "old_name": "文字光锥",
+    "open": "原图里的人、猫和花，到了下半张都缩成了底边的一点小剪影。暗场里几行逐行加宽的亮字，直接撑出了一束光。",
+    "points": [
+      {
+        "title": "给玫瑰测了心率",
+        "text": "红玫瑰那张的顶边印着一行「心率 072」，边角还标着方位和高度，底下却是一枝花在独白。拿仪表数据给植物记出了脉搏，这朵花就像成了被追踪的活物。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "火苗还在往暗处飘",
+        "text": "光锥两侧没用硬边，用喷枪点染出松散的雾边。森林篝火那张，底边的小火苗也拖着这层橙红光雾，火舌的边缘化进暗处，停住的火堆就像还在劈啪冒热气。",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "说白了就是以文字造光：正文取和光晕同一种专色，顺着光锥逐行加宽，排成三角字阵，光束的轮廓就立住了。换画夜里的灯塔也一样，把字行从塔顶拉宽，照样能变出一束探照光。",
+    "trick_prompt": "近黑暗场双色调海报，主体缩成底部微缩剪影；单色喷枪晕出柔边锥形光，同色正文沿光锥逐行加宽排成三角字阵，边角配极小方括号读数。",
+    "when": "明暗反差大的照片：逆光背影、林间篝火、夜灯下的猫，或者黑底红花。",
     "tagline": "把照片主体压成暗场底部的缩微剪影，用逐行加宽的同色文字排成一束锥形微光。",
     "look": "画面像一张孤独温柔的极简夜行电影海报，从原照片里只提炼出主体、最亮处和最暖的那一缕光色，铺在暖调近黑的双色调暗场里。一束锥形光用单色专色与喷枪点染的散射光从暗处渗出，边缘呈雾化柔边，主体被压成光锥底部一小点缩微剪影；色相随照片最暖的光色而变，保持低调明度、高纯度单色与强明暗对比，传达孤寂、静谧而微温的感受。构图沿中轴对称，重心沉在画面下方，上方留出大片干净的暗场空白，空白处不添任何装饰。中上部有两行取自照片具体物件、动作或地点的标题，正文与光同色、沿光锥轮廓排成逐行加宽的三角字阵，以文字造光，写一段不写感悟的心声独白，四角与上下边中点各放一枚像导航仪读数一样的方括号微字；使用中文时一律用简体。",
     "traits": [
