@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 368｜Text Light Cone: keeps the photo and turns its subject and brightest light into a duotone minimalist film poster on a warm near-black field — one cone of airbrushed, mist-soft light in a single saturated low-key colour from the photo's warmest glow, widening rows of light-coloured body copy building the cone, and the subject pressed into a tiny base silhouette under bare dark headroom. Symmetrical and low-weighted, it sets a two-line title naming a concrete object, action or place from the photo, an unmoralising inner monologue, and bracketed navigation readouts at the corners and top and bottom midpoints; Chinese uses simplified characters. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-368 or asks for a text-built light cone, a night-drive film poster or a dark duotone silhouette from a photo.",
+  "skill_description": "XXD Panel 368｜Black Field Light Cone · Airbrush Tint · Cinema Lightbox: keeps the photo and turns its subject and brightest light into a duotone minimalist film poster on a warm near-black field — one cone of airbrushed, mist-soft light in a single saturated low-key colour from the photo's warmest glow, widening rows of light-coloured body copy building the cone, and the subject pressed into a tiny base silhouette under bare dark headroom. Symmetrical and low-weighted, it sets a two-line title naming a concrete object, action or place from the photo, an unmoralising inner monologue, and bracketed navigation readouts at the corners and top and bottom midpoints; Chinese uses simplified characters. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-368 or asks for a text-built light cone, a night-drive film poster or a dark duotone silhouette from a photo.",
   "short_description": "黑底三角光·喷枪点染·影院灯箱：把照片主体压成暗场底部的缩微剪影，用逐行加宽的同色文字排成一束锥形微光",
   "zh-CN": {
     "name": "黑底三角光·喷枪点染·影院灯箱",
@@ -42,7 +42,24 @@
     ]
   },
   "en": {
-    "name": "Text Light Cone",
+    "name": "Black Field Light Cone · Airbrush Tint · Cinema Lightbox",
+    "old_name": "Text Light Cone",
+    "open": "The person, cat and flower from the original photo all shrink to tiny silhouettes along the bottom edge of the lower half. A few lines of bright type widen row by row in the dark, forming a beam of light.",
+    "points": [
+      {
+        "title": "A heart rate for the rose",
+        "text": "Along the top edge of the red rose image, a line reads “心率 072” (heart rate: 072); the corners also show a bearing and altitude, while below, a flower speaks in a monologue. Using instrument readings to give the plant a pulse makes the rose feel like a living thing being tracked.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "The flames still drift into the dark",
+        "text": "The cone of light has no hard edges; airbrush tinting gives it a loose, misty rim. In the forest campfire image, the tiny flames along the bottom edge trail the same orange-red haze, their edges dissolving into the dark. The fire, caught in a still moment, seems to be crackling and sending heat into the air.",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "Put simply, the type makes the light: set the body copy in the same spot colour as the glow, then widen the lines row by row along the cone to form a triangular block of type. That makes the beam's outline stand firm. The same idea works for a night-time lighthouse image: widen the lines from the top of the tower and they become a searchlight beam.",
+    "trick_prompt": "A duotone poster with a near-black dark field and a subject reduced to a tiny silhouette at the bottom; use an airbrush in a single colour to make a soft-edged cone of light, then arrange body-copy lines in the same colour, widening them row by row along the cone into a triangle, with tiny square-bracketed readouts in the corners.",
+    "when": "Photos with strong light-dark contrast: a backlit person seen from behind, a campfire in the woods, a cat under a night light, or a red flower against a black background.",
     "tagline": "Presses your photo's subject into a tiny silhouette beneath a dark-field cone of light built from words.",
     "look": "The design reads like a quiet, lonely minimalist film poster for a late-night drive, distilling only the photo's subject, brightest area and warmest light onto a warm near-black duotone field. One cone of airbrushed, stippled scattered light with mist-soft edges seeps out of the darkness in a single spot colour, while the subject is pressed into a tiny silhouette resting as a small dot at the cone's base; the hue shifts with the warmest light in each photo, held to a low-key value, high monochrome saturation and strong light-dark contrast for a solitary, faintly warm mood. Everything balances along the central axis with the weight sunk low and a wide stretch of empty dark headroom above, with no decorative marks added to the blank space. In the upper middle sits a two-line title drawn from a concrete object, action or place in the photo, beneath it an unmoralising inner monologue in the light's own colour widening row by row along the cone's outline so the words themselves build the light, and at each corner and the top and bottom midpoints sit tiny bracketed labels like navigation-display readouts; whenever Chinese is used, it stays in simplified characters.",
     "traits": [
@@ -65,16 +82,33 @@
     ]
   },
   "ja": {
-    "name": "文字の光錐",
-    "tagline": "写真の主体を暗い地の底に小さなシルエットとして沈め、行ごとに広がる同色の文字で一筋の光の円錐を組みます。",
+    "name": "黒地の三角光・エアブラシ点描・映画館ライトボックス",
+    "old_name": "文字の光錐",
+    "open": "元の写真にいる人、猫、花は、下半分ではどれも小さなシルエットになって、下辺の一点に縮んでいます。暗がりでは、行ごとに幅を広げた明るい文字が、そのまま光の束を形づくっています。",
+    "points": [
+      {
+        "title": "バラに心拍数を記す",
+        "text": "赤いバラの絵では、上端に「心率 072」（心拍数 072）と印字され、隅には方位と高度も記されています。その下では、花がひとりごとを語っています。計器の数値で植物の脈拍を記録すると、この花は追跡されている生き物のように見えてきます。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "炎が暗がりへ流れていく",
+        "text": "光の束の両側はくっきりした線にせず、エアブラシで点々と色を置いて、ゆるい霧の縁をつくっています。森の焚き火の絵では、下辺の小さな炎も橙赤色の光の霧を引き、炎の縁が暗がりに溶けています。静止した焚き火なのに、まだぱちぱちと熱を放っているようです。",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "要するに、文字で光をつくる方法です。本文を光のにじみと同じ特色にして、光の円錐に沿って1行ずつ行の幅を広げ、三角形の文字の列に組めば、光束の輪郭がくっきりします。夜の灯台を描くときも同じで、塔のてっぺんから文字の行を広げれば、探照灯の光をつくれます。",
+    "trick_prompt": "ほとんど黒の暗い画面の2色調ポスター、主役は下部の小さなシルエット、単色のエアブラシで柔らかな縁の円錐形の光を描く、同じ色の本文を光の円錐に沿って1行ずつ広げ、三角形の文字の列に組む、隅にごく小さな角括弧付きの数値。",
+    "when": "明暗の差が大きい写真に。逆光の後ろ姿、森の焚き火、夜の灯りの下の猫、黒地に赤い花など。",
+    "tagline": "写真の主役を暗がりの底に小さなシルエットとして沈め、同じ色の文字を行ごとに広げて、かすかな光の円錐を形づくります。",
     "look": "夜のドライブ映画を思わせる、孤独で穏やかなミニマル調の二色ポスターのように仕上がり、元の写真からは主体と最も明るい箇所、そして一番あたたかい光の色だけを抜き出して、ほのかに暖みを帯びた黒に近い暗い地に沈めます。単色の特色とエアブラシの細かな点描による散乱光が霧のように柔らかな輪郭で暗闇からにじみ出して一筋の光の円錐をつくり、主体はその底に置かれたごく小さなシルエットに収まりますが、色相は写真で一番あたたかい光に合わせて変わりつつ、低い明度と高い彩度の単色、強い明暗対比で静かな微温を保ちます。構図は中心軸で左右対称に整え、重心を下寄りに沈めて上部には広い暗闇の余白を保ち、空き地には装飾を一切足しません。中上部に写真の中の具体的な物や動き、場所から取った二行の題を置き、本文は光と同じ色で円錐の輪郭に沿って行ごとに広がる三角の字組みにして文字で光を形づくり、感想を語らない心の独白を綴り、四隅と上下辺の中央にはナビの表示のような角括弧付きの極小ラベルを添えます（中国語を使う場合は簡体字のみ）。",
     "traits": [
-      "暖みのある近黒の地",
-      "霧状にじみの光の円錐",
-      "行ごとに広がる三角字組み",
-      "底に沈む小さなシルエット",
-      "低明度高彩度の単色",
-      "角括弧のナビ風極小表示"
+      "暖色系のほぼ黒い暗がり",
+      "エアブラシで霧のようにぼかした光の円錐",
+      "行ごとに広がる三角形の文字列",
+      "底辺の小さなシルエット",
+      "高彩度で低明度の単色",
+      "角括弧付きの小さなナビゲーション文字"
     ],
     "good": [
       "夜や暗がりに明確な暖色の光源がある写真：街灯の下で傘を差す人、ランタンを持つ後ろ姿、ろうそくに照らされた横顔、ベッドに差し込む光",
@@ -88,16 +122,33 @@
     ]
   },
   "ko": {
-    "name": "글자 빛원뿔",
-    "tagline": "사진 속 주체를 어두운 바탕 아래의 작은 실루엣으로 누르고, 줄마다 넓어지는 같은 색 글자로 빛의 원뿔을 세웁니다.",
+    "name": "검은 바탕 삼각빛 · 에어브러시 점묘 · 극장 라이트박스",
+    "old_name": "글자 빛원뿔",
+    "open": "원본 사진 속 사람과 고양이, 꽃은 아래쪽 그림에서 밑변의 작은 실루엣으로 줄어들어요. 어두운 장면에 줄마다 폭이 넓어지는 밝은 글자가 빛줄기를 곧장 만들어 내요.",
+    "points": [
+      {
+        "title": "장미의 심박수 측정",
+        "text": "붉은 장미 그림의 위쪽 가장자리에는 '心率 072'(심박 072)가 인쇄되어 있고, 모서리에는 방향과 높이도 적혀 있어요. 아래에서는 꽃 한 송이가 혼잣말을 하고 있죠. 계측 수치로 식물의 맥박을 기록하니, 꽃이 추적당하는 생명체처럼 보여요.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "불꽃은 아직 어둠 속으로 흘러요",
+        "text": "빛 원뿔 양옆은 딱 잘라 경계를 두지 않고, 에어브러시 점묘로 가장자리를 안개처럼 풀었어요. 숲속 모닥불 그림에서는 밑변의 작은 불꽃도 주황빛과 붉은빛 안개를 끌고 있어요. 불꽃 가장자리가 어둠에 녹아들어, 멈춰 있는 모닥불에서도 아직 불꽃이 타닥타닥 튀는 듯해요.",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "쉽게 말해 글자로 빛을 만드는 방식이에요. 본문 글자에 빛무리와 같은 별색을 쓰고, 빛 원뿔을 따라 줄마다 폭을 넓혀 삼각형 글자 배열을 만들면 빛줄기의 윤곽이 잡혀요. 밤의 등대 그림에도 같은 방법을 쓸 수 있어요. 글줄을 탑 꼭대기에서 아래로 넓히면 탐조등 같은 빛줄기가 생겨요.",
+    "trick_prompt": "거의 검은 색조의 투톤 포스터, 주체는 아래쪽의 아주 작은 실루엣으로 축소, 단색 에어브러시로 부드러운 가장자리의 원뿔형 빛을 분사하고 같은 색 본문 글자를 빛 원뿔을 따라 줄마다 넓혀 삼각형 글자 배열로 배치, 모서리에 아주 작은 대괄호 수치",
+    "when": "명암 대비가 큰 사진에 잘 맞아요. 역광을 받은 뒷모습, 숲속 모닥불, 밤 조명 아래의 고양이, 또는 검은 바탕의 붉은 꽃에 써 보세요.",
+    "tagline": "사진 속 주체를 어두운 장면 아래쪽의 작은 실루엣으로 압축하고, 같은 색 글자를 줄마다 넓혀 원뿔형 빛줄기로 배열해요.",
     "look": "밤길 영화 포스터처럼 고독하고 잔잔한 두 색 미니멀 화면으로 바뀌며, 원래 사진에서는 주체와 가장 밝은 곳, 그리고 가장 따뜻한 빛의 색만 추려 온기가 감도는 검정에 가까운 어두운 바탕에 담습니다. 단색 별색과 에어브러시 점묘 산란광, 안개처럼 부드러운 가장자리로 어둠 속에서 원뿔 모양의 빛줄기가 배어 나오고, 주체는 그 빛바닥에 점처럼 작게 눌린 실루엣으로 놓이며, 색상은 사진 속 가장 따뜻한 빛에 따라 달라지되 낮은 명도와 높은 채도의 단색, 강한 명암 대비를 유지해 고요하고 미지근한 온기를 전합니다. 구도는 중심축을 따라 좌우 대칭을 이루고 무게중심을 아래쪽에 가라앉히며, 위쪽에는 넓은 어두운 여백을 비워 두고 빈 공간에는 어떤 장식도 더하지 않습니다. 중상단에는 사진 속 구체적인 사물이나 동작, 장소에서 따온 두 줄 제목을 두고, 본문은 빛과 같은 색으로 원뿔 윤곽을 따라 줄마다 넓어지는 삼각 글자 배열을 이루어 글자로 빛을 만들며 감상이나 교훈이 없는 속마음 독백을 적고, 네 모서리와 위아래 변 가운데에는 내비게이션 수치 같은 대괄호 작은 표기를 넣으며 중국어를 쓸 때는 간체자만 사용합니다.",
     "traits": [
-      "온기 있는 근흑 바탕",
-      "안개처럼 번지는 원뿔 빛",
-      "줄마다 넓어지는 삼각 글자 배열",
-      "바닥의 작은 실루엣",
-      "저명도 고채도 단색",
-      "대괄호 내비게이션 소표기"
+      "따뜻한 기운이 도는 거의 검은 장면",
+      "에어브러시로 가장자리를 안개처럼 부드럽게 흐린 원뿔형 빛",
+      "줄마다 넓어지는 삼각형 글자 배열",
+      "아래쪽의 작은 실루엣",
+      "채도는 높고 명도는 낮은 단색",
+      "대괄호로 표시한 작은 안내 문구"
     ],
     "good": [
       "밤이나 어두운 곳에 따뜻한 광원이 분명한 사진: 가로등 아래 우산을 쓴 사람, 등불을 든 뒷모습, 촛불 앞의 얼굴, 침대 위로 스며든 한 줄기 빛",
@@ -111,16 +162,33 @@
     ]
   },
   "ar": {
-    "name": "مخروط الكلمات المضيء",
-    "tagline": "يضغط عنصر صورتك إلى ظلّ دقيق أسفل أرضية داكنة، ويبني فوقه مخروط ضوء دافئاً من سطور تتّسع صفّاً بعد صف.",
+    "name": "خلفية سوداء ومثلث ضوئي · تلوين جزئي بالرشّ · صندوق إضاءة سينمائي",
+    "old_name": "مخروط الكلمات المضيء",
+    "open": "يتقلّص الشخص والقطّة والزهرة من الصورة الأصلية في النصف السفلي إلى صور ظلية صغيرة عند الحافة السفلية. وفي المشهد المعتم، تصنع بضعة أسطر من الكلمات المضيئة يتسع كلٌّ منها تدريجياً شعاعاً من الضوء.",
+    "points": [
+      {
+        "title": "قياس نبض الوردة",
+        "text": "في صورة الوردة الحمراء، يظهر على الحافة العلوية سطر يقول «心率 072» (معدل النبض 072)، وتظهر عند الزوايا أيضاً بيانات الاتجاه والارتفاع، بينما تحتها زهرة تتحدث إلى نفسها. تسجّل بيانات الأجهزة نبض النبات، فتبدو الزهرة كأنها كائن حيّ يجري تتبعه.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "اللهب ما زال ينجرف نحو العتمة",
+        "text": "جوانب مخروط الضوء بلا حواف حادة؛ فقد رُسمت بالرشّ لتظهر كضباب متناثر. وفي صورة نار المخيم في الغابة، يحيط بلهيب صغير عند الحافة السفلية هذا الضباب البرتقالي المحمر أيضاً؛ فتذوب أطراف اللهب في العتمة، وتبدو كومة النار الساكنة كأنها ما زالت تفرقع وتطلق الحرارة.",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "ببساطة، يصنع النص الضوء: يُطبع النص بلون خاص واحد يطابق لون الهالة، وتتسع أسطره تدريجياً على امتداد مخروط الضوء، فتكوّن صفوفاً مثلثة وتحدّد محيط الشعاع. ويمكن تطبيق الفكرة على منارة ليلية أيضاً؛ إذ تتسع الأسطر انطلاقاً من قمة البرج، فتتحول إلى شعاع كشاف.",
+    "trick_prompt": "ملصق ثنائي اللون بمشهد معتم يكاد يكون أسود، يتقلص فيه العنصر الأساسي إلى صورة ظلية صغيرة عند الأسفل؛ هالة ناعمة الحواف على شكل مخروط مرسومة بالرشّ بلون واحد، ونص باللون نفسه تتسع أسطره تدريجياً على امتداد المخروط لتشكّل صفوفاً مثلثة، مع قراءات صغيرة جداً بين قوسين مربعين عند الزوايا.",
+    "when": "صور ذات تباين قوي بين الضوء والظل: شخص من الخلف في ضوء معاكس، نار مخيم بين الأشجار، قطّة تحت ضوء ليلي، أو زهرة حمراء على خلفية سوداء.",
+    "tagline": "يحوّل العنصر الأساسي في الصورة إلى صورة ظلية مصغّرة عند أسفل مشهد داكن، ويصوغ من كلمات تتسع سطورها تدريجياً وهجاً مخروطياً خافتاً.",
     "look": "تبدو اللوحة كملصق فيلم ليليّ هادئ ومقتصد بلونين، إذ لا تستخلص من الصورة الأصلية سوى العنصر الرئيسي وأشدّ موضع إضاءة فيها وأدفأ لون ضوئي لتضعه على أرضية دافئة تقارب السواد. ينساب من العتمة مخروط ضوء واحد بلون خاصّ مفرد عبر رشّ ناعم منقّط وحواف ضبابية رقيقة، فيما يُضغط العنصر إلى ظلّ دقيق كالنقطة عند قاعدة المخروط؛ وتتبدّل درجة اللون وفق أدفأ ضوء في كل صورة مع الحفاظ على سطوع منخفض وتشبع لوني عالٍ وتباين حاد بين النور والظلمة ينقل إحساساً بالعزلة والسكينة والدفء الخفيف. يتّزن التكوين بتماثل حول المحور الأوسط مع ثقل هابط إلى الأسفل وفراغ علويّ داكن فسيح لا تُضاف إليه أي زخارف. وفي أعلى الوسط يظهر عنوان من سطرين مأخوذ من شيء ملموس أو حركة أو مكان في الصورة، وتحته نصّ بلون الضوء نفسه تتّسع سطوره صفّاً بعد صفّ على هيئة مثلّث يشكّل الضوء بالكلمات ويحمل مناجاة داخلية بلا مواعظ، بينما تجلس في الزوايا الأربع ومنتصفي الحافتين العليا والسفلى قراءات دقيقة بين قوسين معقوفين تشبه شاشة ملاحة، وتُكتب الصينية عند استخدامها بالحروف المبسّطة فقط.",
     "traits": [
-      "أرضية دافئة تقارب السواد",
-      "مخروط ضوء ضبابي بالرشّ",
-      "نصّ مثلّثيّ يبني الضوء",
-      "ظلّ دقيق عند القاعدة",
-      "لون أحاديّ داكن عالي التشبع",
-      "قراءات ملاحة بين قوسين معقوفين"
+      "مشهد داكن يكاد يكون أسود بدرجات دافئة",
+      "مخروط ضوء ضبابي مرسوم بالرشّ",
+      "صفوف كلمات مثلثة تتسع تدريجياً",
+      "صورة ظلية مصغّرة عند الأسفل",
+      "لون واحد مشبع منخفض السطوع",
+      "نصوص إرشادية صغيرة جداً بين قوسين مربعين"
     ],
     "good": [
       "لقطات ليلية أو خافتة فيها مصدر ضوء دافئ واضح: شخص بمظلة تحت مصباح شارع، حامل مصباح زيتي، وجه على ضوء شمعة، خيط ضوء على سرير",

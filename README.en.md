@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 368｜Text Light Cone
+# XXD Panel 368｜Black Field Light Cone · Airbrush Tint · Cinema Lightbox
 
 **Presses your photo's subject into a tiny silhouette beneath a dark-field cone of light built from words.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+The person, cat and flower from the original photo all shrink to tiny silhouettes along the bottom edge of the lower half. A few lines of bright type widen row by row in the dark, forming a beam of light.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="A heart rate for the rose"><br><sub>06 · Red rose in dark room</sub><br><strong>A heart rate for the rose</strong><br>Along the top edge of the red rose image, a line reads “心率 072” (heart rate: 072); the corners also show a bearing and altitude, while below, a flower speaks in a monologue. Using instrument readings to give the plant a pulse makes the rose feel like a living thing being tracked.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-02.png" alt="The flames still drift into the dark"><br><sub>02 · Person sitting by a campfire</sub><br><strong>The flames still drift into the dark</strong><br>The cone of light has no hard edges; airbrush tinting gives it a loose, misty rim. In the forest campfire image, the tiny flames along the bottom edge trail the same orange-red haze, their edges dissolving into the dark. The fire, caught in a still moment, seems to be crackling and sending heat into the air.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Put simply, the type makes the light: set the body copy in the same spot colour as the glow, then widen the lines row by row along the cone to form a triangular block of type. That makes the beam's outline stand firm. The same idea works for a night-time lighthouse image: widen the lines from the top of the tower and they become a searchlight beam.
+
+Copy this line:
+
+> A duotone poster with a near-black dark field and a subject reduced to a tiny silhouette at the bottom; use an airbrush in a single colour to make a soft-edged cone of light, then arrange body-copy lines in the same colour, widening them row by row along the cone into a triangle, with tiny square-bracketed readouts in the corners.
+
+**When to use it:** Photos with strong light-dark contrast: a backlit person seen from behind, a campfire in the woods, a cat under a night light, or a red flower against a black background.
+
+**Formerly:** Text Light Cone<br>**Keywords:** Warm near-black field · Airbrushed mist-soft light cone · Widening triangular text cone · Tiny base silhouette · Low-key saturated monochrome · Bracketed navigation readouts
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 368 prompt.
 
-- **What it looks like:** The design reads like a quiet, lonely minimalist film poster for a late-night drive, distilling only the photo's subject, brightest area and warmest light onto a warm near-black duotone field. One cone of airbrushed, stippled scattered light with mist-soft edges seeps out of the darkness in a single spot colour, while the subject is pressed into a tiny silhouette resting as a small dot at the cone's base; the hue shifts with the warmest light in each photo, held to a low-key value, high monochrome saturation and strong light-dark contrast for a solitary, faintly warm mood. Everything balances along the central axis with the weight sunk low and a wide stretch of empty dark headroom above, with no decorative marks added to the blank space. In the upper middle sits a two-line title drawn from a concrete object, action or place in the photo, beneath it an unmoralising inner monologue in the light's own colour widening row by row along the cone's outline so the words themselves build the light, and at each corner and the top and bottom midpoints sit tiny bracketed labels like navigation-display readouts; whenever Chinese is used, it stays in simplified characters.
-- **Keywords:** Warm near-black field · Airbrushed mist-soft light cone · Widening triangular text cone · Tiny base silhouette · Low-key saturated monochrome · Bracketed navigation readouts
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
